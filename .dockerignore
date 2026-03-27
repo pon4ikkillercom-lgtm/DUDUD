@@ -1,0 +1,14 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+*.db
+.venv
+.env
+*.log
+.pytest_cache
+.coverage
+htmlcov
+.DS_Store
+Thumbs.db
